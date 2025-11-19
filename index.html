@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Basketball Score Counter</title>
+    <!-- Import the font for the counter -->
+    <link
+      href="https://fonts.cdnfonts.com/css/cursed-timer-ulil"
+      rel="stylesheet"
+    />
+
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="team-section home">
+        <!-- Home team -->
+        <h3>HOME</h3>
+        <div class="score-board">
+          <div class="score" id="homeScore">0</div>
+        </div>
+        <div class="buttons">
+          <button
+            class="home-btns"
+            onclick="incrementScore('home')"
+            aria-label="Add 1 point to Home"
+          >
+            +1
+          </button>
+          <button
+            onclick="incrementScore('home', 2)"
+            aria-label="Add 2 points to Home"
+          >
+            +2
+          </button>
+          <button
+            onclick="incrementScore('home', 3)"
+            aria-label="Add 3 points to Home"
+          >
+            +3
+          </button>
+        </div>
+      </div>
+
+      <!-- Reset counters -->
+      <button id="reset-btn" onclick="resetScores()">Reset</button>
+
+      <!-- Away team -->
+      <div class="team-section away">
+        <h3>AWAY</h3>
+        <div class="score-board">
+          <div class="score" id="awayScore">0</div>
+        </div>
+        <div class="buttons">
+          <button
+            onclick="incrementScore('away')"
+            aria-label="Add 1 point to Away"
+          >
+            +1
+          </button>
+          <button
+            onclick="incrementScore('away', 2)"
+            aria-label="Add 2 points to Away"
+          >
+            +2
+          </button>
+          <button
+            onclick="incrementScore('away', 3)"
+            aria-label="Add 3 points to Away"
+          >
+            +3
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Link to JavaScript file -->
+    <script src="index.js"></script>
+  </body>
+</html>
